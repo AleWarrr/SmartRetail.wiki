@@ -10,6 +10,6 @@ Este proyecto tiene como objetivo desarrollar una solución tecnológica para ay
 - Ayudar en la toma de decisiones basada en datos.
 
 ## Enlaces Útiles
-- [Historias de Usuario](./User-Stories)
-- [Funcionalidades](./Features)
+- [Historias de Usuario](./Historias-de-usuario)
+- [Funcionalidades](./Funcionalidades)
 - [Sprints](./Sprints)
