@@ -1,5 +1,5 @@
 ### Sprint # (inicio - fin)
-* [Plantilla Sprint](https://github.com/UCM-FDI-DISIA/project-dos_gp/wiki/Sprint-%23-(inicio-%E2%80%90-fin))
+* [Plantilla Sprint](https://github.com/AleWarrr/SmartRetail/wiki/Sprint-%23-(inicio-%E2%80%90-fin))
 
 ### Sprint 6 (24/04 - 07/05)
 * [Backlog]()
